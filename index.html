@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chaos Engineering Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔥 Chaos Engineering Dashboard</h1>
+
+<div class="card">
+  <h2>Create Experiment</h2>
+  
+  <select id="type">
+    <option value="latency">Latency Injection</option>
+    <option value="cpu">CPU Stress</option>
+    <option value="region">Region Failure</option>
+  </select>
+
+  <input type="number" id="radius" placeholder="Blast Radius %" />
+
+  <button onclick="createExperiment()">Create</button>
+</div>
+
+<div class="card">
+  <h2>Experiments</h2>
+  <ul id="list"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
